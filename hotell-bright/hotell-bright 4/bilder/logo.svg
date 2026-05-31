@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Bakgrund -->
+  <circle cx="100" cy="100" r="95" fill="#1a3a5c" stroke="#ffffff" stroke-width="4"/>
+  <!-- Berg -->
+  <polygon points="100,30 145,110 55,110" fill="#ffffff" opacity="0.9"/>
+  <polygon points="65,75 100,30 135,75 120,75 100,45 80,75" fill="#1a3a5c"/>
+  <!-- Snö på toppen -->
+  <polygon points="100,30 118,60 82,60" fill="#e8f4fd"/>
+  <!-- Skidåkare (stiliserad) -->
+  <circle cx="100" cy="88" r="6" fill="#cc0000"/>
+  <line x1="100" y1="94" x2="100" y2="108" stroke="#cc0000" stroke-width="3" stroke-linecap="round"/>
+  <line x1="88" y1="100" x2="112" y2="100" stroke="#cc0000" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100" y1="108" x2="90" y2="118" stroke="#cc0000" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100" y1="108" x2="110" y2="118" stroke="#cc0000" stroke-width="3" stroke-linecap="round"/>
+  <!-- Skidor -->
+  <line x1="84" y1="120" x2="96" y2="118" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="104" y1="118" x2="116" y2="120" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Text -->
+  <text x="100" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" letter-spacing="2">SKI RESORT</text>
+  <text x="100" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#aad4f0" letter-spacing="1">HOTELL BRIGHT</text>
+  <!-- Yttre ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#aad4f0" stroke-width="1.5" opacity="0.5"/>
+</svg>

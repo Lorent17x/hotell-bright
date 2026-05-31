@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hitta till Hotell Bright på Storgatan 1 i Storstad. Se karta och vägbeskrivning.">
+  <title>Hitta – Hotell Bright</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-logo">
+      <img src="bilder/logo.svg" alt="Hotell Bright Ski Resort logotyp">
+    </div>
+    <div class="header-bild">
+      <img src="bilder/header.webp" alt="Skidåkare på snöigt berg vid Hotell Bright">
+    </div>
+  </header>
+
+  <nav aria-label="Huvudnavigering">
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-lista" aria-label="Öppna meny">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-lista" id="nav-lista">
+      <li><a href="index.html">Välkommen</a></li>
+      <li><a href="boka.html">Boka</a></li>
+      <li><a href="hitta.html" class="aktiv">Hitta</a></li>
+      <li><a href="mat.html">Mat</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="tva-kolumner">
+
+      <div class="panel">
+        <h1>Hitta</h1>
+        <div class="karta-wrapper">
+          <iframe
+            title="Karta till Hotell Bright, Storgatan 1, Storstad"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2034.7!2d18.0686!3d59.3293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f763119640bcb%3A0xa80d27d3679d7766!2sStockholm%20City%20Hall!5e0!3m2!1ssv!2sse!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Adress och kontakt</h2>
+        <ul class="oppet-lista">
+          <li>Storgatan 1</li>
+          <li>123 45 Storstad</li>
+          <li>Telefon: 012 - 12 34 56</li>
+          <li>E-post: info@hotellbright.se</li>
+        </ul>
+
+        <h2 class="rubrik-avstand">Parkering</h2>
+        <p>
+          Det finns gratis parkering direkt utanför hotellet. Vi har även plats för bussar och
+          större fordon på baksidan av byggnaden. Kontakta receptionen vid frågor.
+        </p>
+
+        <h2 class="rubrik-avstand">Kollektivtrafik</h2>
+        <p>
+          Buss nummer 4 och 17 stannar precis utanför hotellet. Tågstationen ligger bara
+          fem minuters promenad bort längs Storgatan.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Hotell Bright | Storgatan 1 | 123 45 Storstad | 012 - 12 34 56</p>
+  </footer>
+
+</body>
+</html>

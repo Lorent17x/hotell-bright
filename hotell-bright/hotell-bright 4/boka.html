@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boka rum på Hotell Bright i Storstad. Fyll i formuläret så kontaktar vi dig.">
+  <title>Boka – Hotell Bright</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-logo">
+      <img src="bilder/logo.svg" alt="Hotell Bright Ski Resort logotyp">
+    </div>
+    <div class="header-bild">
+      <img src="bilder/header.webp" alt="Skidåkare på snöigt berg vid Hotell Bright">
+    </div>
+  </header>
+
+  <nav aria-label="Huvudnavigering">
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-lista" aria-label="Öppna meny">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-lista" id="nav-lista">
+      <li><a href="index.html">Välkommen</a></li>
+      <li><a href="boka.html" class="aktiv">Boka</a></li>
+      <li><a href="hitta.html">Hitta</a></li>
+      <li><a href="mat.html">Mat</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="panel">
+      <h1>Boka rum</h1>
+      <p>Fyll i dina uppgifter nedan så kontaktar vi dig för att bekräfta din bokning.</p>
+
+      <form class="formular" action="#" method="post">
+
+        <div class="formular-vanster">
+          <div>
+            <label for="fornamn">Förnamn</label>
+            <input type="text" id="fornamn" name="fornamn" placeholder="Ditt förnamn">
+          </div>
+          <div>
+            <label for="efternamn">Efternamn</label>
+            <input type="text" id="efternamn" name="efternamn" placeholder="Ditt efternamn">
+          </div>
+          <div>
+            <label for="rumstyp">Rumstyp</label>
+            <input type="text" id="rumstyp" name="rumstyp" placeholder="t.ex. enkelrum, dubbelrum">
+          </div>
+          <div>
+            <label for="ovrigt">Övrigt</label>
+            <textarea id="ovrigt" name="ovrigt" placeholder="Eventuella önskemål..."></textarea>
+          </div>
+        </div>
+
+        <div class="formular-hoger">
+          <fieldset class="formular-fieldset">
+            <legend class="formular-legend">Frukost inkluderat?</legend>
+            <div class="formular-radio">
+              <label>
+                <input type="radio" name="frukost" value="ja"> Ja
+              </label>
+              <label>
+                <input type="radio" name="frukost" value="nej"> Nej
+              </label>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="knapp">Skicka</button>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>Hotell Bright | Storgatan 1 | 123 45 Storstad | 012 - 12 34 56</p>
+  </footer>
+
+</body>
+</html>
