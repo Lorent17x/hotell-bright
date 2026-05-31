@@ -1,0 +1,407 @@
+/* =============================================
+   Hotell Bright – Gemensam stilmall
+   ============================================= */
+
+/* === Grundinställningar === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --rod: #cc0000;
+  --rod-mork: #990000;
+  --rod-ljus: #e60000;
+  --rod-panel: rgba(150, 0, 0, 0.6);
+  --vit: #ffffff;
+  --text-ljus: #f5f5f5;
+  --text-mork: #1a1a1a;
+  --border-radius: 14px;
+  --border-radius-liten: 8px;
+  --skugga: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-color: var(--rod);
+  color: var(--vit);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Header === */
+header {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--vit);
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  overflow: hidden;
+  max-width: 1100px;
+  margin: 18px auto 0;
+  width: 95%;
+}
+
+.header-logo {
+  flex: 0 0 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--vit);
+  padding: 10px;
+}
+
+.header-logo img {
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+}
+
+.header-bild {
+  flex: 1;
+  overflow: hidden;
+}
+
+.header-bild img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+/* === Navigering === */
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 95%;
+  background-color: var(--rod-mork);
+  border-radius: var(--border-radius);
+  padding: 0 20px;
+  margin-top: 8px;
+  position: relative;
+}
+
+.nav-lista {
+  list-style: none;
+  display: flex;
+  gap: 0;
+}
+
+.nav-lista li a {
+  display: block;
+  color: var(--vit);
+  text-decoration: none;
+  padding: 14px 28px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  border-radius: var(--border-radius);
+  transition: background 0.2s;
+}
+
+.nav-lista li a:hover,
+.nav-lista li a.aktiv {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Hamburgermeny – dold på desktop */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 14px 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background-color: var(--vit);
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* === Huvudinnehåll === */
+main {
+  flex: 1;
+  max-width: 1100px;
+  margin: 16px auto;
+  width: 95%;
+}
+
+/* === Innehållspanel === */
+.panel {
+  background-color: var(--rod-panel);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  box-shadow: var(--skugga);
+}
+
+/* === Tvåkolumnslayout === */
+.tva-kolumner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 0;
+}
+
+/* === Sidfot === */
+footer {
+  background-color: var(--rod-mork);
+  border-radius: var(--border-radius);
+  max-width: 1100px;
+  margin: 0 auto 18px;
+  width: 95%;
+  padding: 18px 28px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-ljus);
+}
+
+/* === Rubriker === */
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 14px;
+  color: var(--vit);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: var(--vit);
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--vit);
+}
+
+/* === Löptext === */
+p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-ljus);
+  text-align: left;
+  max-width: 65ch;
+}
+
+/* === Bilder i innehåll === */
+.bild-rund {
+  width: 100%;
+  border-radius: var(--border-radius-liten);
+  object-fit: cover;
+  display: block;
+}
+
+/* === Matkort === */
+.mat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.mat-kort {
+  background-color: var(--rod-panel);
+  border-radius: var(--border-radius-liten);
+  overflow: hidden;
+  text-align: center;
+}
+
+.mat-kort img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.mat-kort p {
+  padding: 8px;
+  text-align: center;
+  font-weight: 600;
+  max-width: none;
+}
+
+/* === Knapp === */
+.knapp {
+  display: inline-block;
+  background-color: #555;
+  color: var(--vit);
+  border: none;
+  border-radius: var(--border-radius-liten);
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 12px;
+  transition: background 0.2s;
+}
+
+.knapp:hover {
+  background-color: #333;
+}
+
+/* === Bokningsformulär === */
+.formular {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.formular-vanster,
+.formular-hoger {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formular label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: var(--vit);
+}
+
+.formular input[type="text"],
+.formular textarea,
+.formular select {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--border-radius-liten);
+  border: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: var(--text-mork);
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.formular textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.formular-radio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formular-radio label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.formular-radio input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--rod-mork);
+}
+
+/* === Karta === */
+.karta-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: var(--border-radius-liten);
+  overflow: hidden;
+}
+
+.karta-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* === Öppettider === */
+.oppet-lista {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.oppet-lista li {
+  padding: 4px 0;
+  font-size: 1rem;
+  color: var(--text-ljus);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* =============================================
+   Responsiv – Mobil
+   ============================================= */
+@media (max-width: 700px) {
+
+  header {
+    flex-direction: column;
+    border-radius: var(--border-radius);
+  }
+
+  .header-logo {
+    flex: none;
+    padding: 14px;
+  }
+
+  .header-logo img {
+    width: 80px;
+  }
+
+  .header-bild img {
+    height: 110px;
+  }
+
+  /* Hamburgermeny */
+  .hamburger {
+    display: flex;
+  }
+
+  nav {
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav-lista {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 10px;
+  }
+
+  .nav-lista.oppen {
+    display: flex;
+  }
+
+  .nav-lista li a {
+    padding: 12px 16px;
+  }
+
+  /* Kolumner staplas */
+  .tva-kolumner {
+    grid-template-columns: 1fr;
+  }
+
+  .formular {
+    grid-template-columns: 1fr;
+  }
+
+  .mat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Restaurangen på Hotell Bright serverar frukost och middag med lokala råvaror. Se öppettider och matsedel.">
+  <title>Mat – Hotell Bright</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-logo">
+      <img src="bilder/logo.svg" alt="Hotell Bright Ski Resort logotyp">
+    </div>
+    <div class="header-bild">
+      <img src="bilder/header.webp" alt="Skidåkare på snöigt berg vid Hotell Bright">
+    </div>
+  </header>
+
+  <nav aria-label="Huvudnavigering">
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-lista" aria-label="Öppna meny">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-lista" id="nav-lista">
+      <li><a href="index.html">Välkommen</a></li>
+      <li><a href="boka.html">Boka</a></li>
+      <li><a href="hitta.html">Hitta</a></li>
+      <li><a href="mat.html" class="aktiv">Mat</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="tva-kolumner">
+
+      <div class="panel">
+        <h1>Restaurangen</h1>
+        <h2>Öppet tider:</h2>
+        <ul class="oppet-lista">
+          <li>Frukost: 07:00–11:00</li>
+          <li>Middag: 15:00–19:00</li>
+        </ul>
+        <p style="margin-top: 16px;">
+          Vi lagar mat med kärlek och lokala råvaror. Vare sig du vill börja dagen med en
+          härlig frukostbuffé eller avsluta kvällen med en tre-rätters middag – vi har något
+          för alla smaker. Välkommen till bordet!
+        </p>
+      </div>
+
+      <div class="panel">
+        <h2>Våra måltider</h2>
+        <div class="mat-grid">
+          <div class="mat-kort">
+            <img src="bilder/frukost.webp" alt="Frukostbuffé med bröd, ost och frukt">
+            <p>Frukost</p>
+          </div>
+          <div class="mat-kort">
+            <img src="bilder/middag.webp" alt="Fin middagsrätt med kött och grönsaker">
+            <p>Middag</p>
+          </div>
+        </div>
+        <a href="boka.html" class="knapp">Läs mer</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Hotell Bright | Storgatan 1 | 123 45 Storstad | 012 - 12 34 56</p>
+  </footer>
+
+</body>
+</html>
